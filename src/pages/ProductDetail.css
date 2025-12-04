@@ -162,7 +162,7 @@
   gap: 1.5rem;
 }
 
-/* --- THÊM MỚI: CSS CHO HỘP GIAO HÀNG --- */
+/* --- CSS CHO HỘP GIAO HÀNG --- */
 .delivery-estimation-box {
   display: flex;
   gap: 1rem;
@@ -198,7 +198,7 @@
   font-weight: 500;
 }
 
-/* --- THÊM MỚI: CSS CHO TAB MÔ TẢ (SECTION 2) --- */
+/* --- CSS CHO TAB MÔ TẢ (SECTION 2) --- */
 .product-extra-details {
   background-color: #fff;
   border-radius: 8px;
@@ -248,4 +248,44 @@
 }
 .tab-content li {
   margin-bottom: 0.5rem;
+}
+
+/* --- THÊM MỚI: CSS CHO NÚT CHỌN LOẠI HÌNH MUA --- */
+.buy-type-selector {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+.type-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+.type-btn.active {
+  background-color: #222;
+  color: white;
+  border-color: #222;
+}
+.business-logic-note {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+.business-logic-note.wholesale {
+  background-color: #fff3cd;
+  color: #856404;
+}
+.business-logic-note svg {
+  margin-top: 3px;
+  flex-shrink: 0;
 }
